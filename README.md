@@ -20,3 +20,5 @@ python -m streamlit run app.py --server.address 127.0.0.1
 ```
 
 Choose **Pesquisa reproduzível** to open the archived summary without a database. See the [technical guide](TECHNICAL.md), [full results](RESULTS.md), and [information availability and limitations](METHODOLOGY.md).
+
+The project code is available under the [MIT License](LICENSE).
