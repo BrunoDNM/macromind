@@ -225,10 +225,17 @@ class ResearchStore:
                     return (row["window"], row["origin"], row["horizon"], row["model"])
 
                 if sorted(old, key=order) != sorted(details, key=order):
-                    for saved, current in zip(sorted(old, key=order), sorted(details, key=order)):
+                    for saved, current in zip(
+                        sorted(old, key=order), sorted(details, key=order)
+                    ):
                         for field in saved.keys() | current.keys():
                             if saved.get(field) != current.get(field):
-                                print("Mismatch:", field, repr(saved.get(field)), repr(current.get(field)))
+                                print(
+                                    "Mismatch:",
+                                    field,
+                                    repr(saved.get(field)),
+                                    repr(current.get(field)),
+                                )
                     raise ValueError(
                         "Reproducibility failure: same identity produced different forecasts"
                     )
