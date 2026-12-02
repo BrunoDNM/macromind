@@ -1,0 +1,25 @@
+{
+  "key": "ibc_br",
+  "label": "IBC-Br sem ajuste sazonal",
+  "unit": "index; base conforme metadados SGS",
+  "frequency": "monthly",
+  "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.24363/dados",
+  "documentation_url": "https://www3.bcb.gov.br/sgspub/consultarvalores/consultarValoresSeries.do?method=consultarSeries&series=24363",
+  "provider": "sgs",
+  "retrieved_at": "2026-11-06T00:02:28.658828+00:00",
+  "release_at": null,
+  "request_url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.24363/dados?formato=json&dataInicial=01%2F01%2F2000&dataFinal=05%2F11%2F2026",
+  "request_urls": [
+    "https://api.bcb.gov.br/dados/serie/bcdata.sgs.24363/dados?formato=json&dataInicial=01%2F01%2F2000&dataFinal=05%2F11%2F2026"
+  ],
+  "request_start": "2000-01-01",
+  "request_end": "2026-11-05",
+  "raw_sha256": "29387d678f1c969e53ec47baf2becf025aba4922bc00cd136f754efeecebcd6f",
+  "csv_sha256": "b36442e54fb6379996d1bb25d5770ee737a212b70ac552fc0cfa182e598f49d3",
+  "csv": "ibc_br-20261106T000228658828-29387d678f1c.csv",
+  "raw": "ibc_br-20261106T000228658828-29387d678f1c.raw",
+  "rows": 284,
+  "data_kind": "real",
+  "availability_basis": "retrieval",
+  "limitation": "No historical publication dates or vintages verified; strict availability begins at retrieval."
+}

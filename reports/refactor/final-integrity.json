@@ -1,0 +1,14 @@
+{
+  "original_data_and_research_artifacts_verified": 44,
+  "artifact_changes": [],
+  "modified_or_replaced_sources_and_docs": [
+    "README.md",
+    "src/store.py",
+    "src/research.py",
+    "src/indicators.py",
+    "tests/test_research.py"
+  ],
+  "final_source_sha256": "7e15ec6b3baf6f075d3a801488a9a5a0581c59b6f47056fc6d69ebefd2d4b005",
+  "benchmark_results_equal_original": true,
+  "disposable_mysql_stopped": true
+}

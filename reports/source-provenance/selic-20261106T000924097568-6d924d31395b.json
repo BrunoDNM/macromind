@@ -1,0 +1,25 @@
+{
+  "key": "selic",
+  "label": "Selic acumulada no mês",
+  "unit": "% monthly",
+  "frequency": "monthly",
+  "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.4390/dados",
+  "documentation_url": "https://www3.bcb.gov.br/sgspub/consultarvalores/consultarValoresSeries.do?method=consultarSeries&series=4390",
+  "provider": "sgs",
+  "retrieved_at": "2026-11-06T00:09:24.097568+00:00",
+  "release_at": null,
+  "request_url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.4390/dados?formato=json&dataInicial=01%2F01%2F2000&dataFinal=05%2F11%2F2026",
+  "request_urls": [
+    "https://api.bcb.gov.br/dados/serie/bcdata.sgs.4390/dados?formato=json&dataInicial=01%2F01%2F2000&dataFinal=05%2F11%2F2026"
+  ],
+  "request_start": "2000-01-01",
+  "request_end": "2026-11-05",
+  "raw_sha256": "6d924d31395b9cf445226b666f5430590406fe1440e2109e39024de4a4080470",
+  "csv_sha256": "53dec2a541a5936028142358160a252303b854b43b634ddd841672e27b75d5e1",
+  "csv": "selic-20261106T000924097568-6d924d31395b.csv",
+  "raw": "selic-20261106T000924097568-6d924d31395b.raw",
+  "rows": 322,
+  "data_kind": "real",
+  "availability_basis": "retrieval",
+  "limitation": "No historical publication dates or vintages verified; strict availability begins at retrieval."
+}

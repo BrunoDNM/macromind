@@ -1,0 +1,25 @@
+{
+  "key": "focus_ipca12",
+  "label": "Focus mediana IPCA próximos 12 meses, não suavizada, base 0",
+  "unit": "% next 12 months",
+  "frequency": "daily survey; monthly last survey",
+  "url": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoInflacao12Meses",
+  "documentation_url": "https://dadosabertos.bcb.gov.br/dataset/expectativas-mercado",
+  "provider": "focus",
+  "retrieved_at": "2026-11-06T00:04:51.048817+00:00",
+  "release_at": null,
+  "request_url": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoInflacao12Meses?%24format=json&%24filter=Indicador%20eq%20%27IPCA%27%20and%20Suavizada%20eq%20%27N%27%20and%20baseCalculo%20eq%200%20and%20Data%20ge%20%272000-01-01%27%20and%20Data%20le%20%272026-11-05%27&%24orderby=Data%20asc&%24top=10000",
+  "request_urls": [
+    "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoInflacao12Meses?%24format=json&%24filter=Indicador%20eq%20%27IPCA%27%20and%20Suavizada%20eq%20%27N%27%20and%20baseCalculo%20eq%200%20and%20Data%20ge%20%272000-01-01%27%20and%20Data%20le%20%272026-11-05%27&%24orderby=Data%20asc&%24top=10000"
+  ],
+  "request_start": "2000-01-01",
+  "request_end": "2026-11-05",
+  "raw_sha256": "60fc485003bd78715120cd2c59fd904861295ac38a6435387f2458d07c511aec",
+  "csv_sha256": "019615ac6fdde139d5016103866cb852cb154ff8f1032a9c0b61bf84f157161e",
+  "csv": "focus_ipca12-20261106T000451048817-60fc485003bd.csv",
+  "raw": "focus_ipca12-20261106T000451048817-60fc485003bd.raw",
+  "rows": 300,
+  "data_kind": "real",
+  "availability_basis": "retrieval",
+  "limitation": "No historical publication dates or vintages verified; strict availability begins at retrieval."
+}

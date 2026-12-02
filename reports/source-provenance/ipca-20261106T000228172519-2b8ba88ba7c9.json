@@ -1,0 +1,25 @@
+{
+  "key": "ipca",
+  "label": "IPCA mensal",
+  "unit": "% monthly",
+  "frequency": "monthly",
+  "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.433/dados",
+  "documentation_url": "https://www3.bcb.gov.br/sgspub/consultarvalores/consultarValoresSeries.do?method=consultarSeries&series=433",
+  "provider": "sgs",
+  "retrieved_at": "2026-11-06T00:02:28.172519+00:00",
+  "release_at": null,
+  "request_url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.433/dados?formato=json&dataInicial=01%2F01%2F2000&dataFinal=05%2F11%2F2026",
+  "request_urls": [
+    "https://api.bcb.gov.br/dados/serie/bcdata.sgs.433/dados?formato=json&dataInicial=01%2F01%2F2000&dataFinal=05%2F11%2F2026"
+  ],
+  "request_start": "2000-01-01",
+  "request_end": "2026-11-05",
+  "raw_sha256": "2b8ba88ba7c9202a2dd7a12d6e05cd8f2e54ceb3c3b5ffd9f8e3cbbe43314fea",
+  "csv_sha256": "eba77c87de9c8c44eccd844e6bf3d48424c9e6fa044a768f68e72726b82c53a8",
+  "csv": "ipca-20261106T000228172519-2b8ba88ba7c9.csv",
+  "raw": "ipca-20261106T000228172519-2b8ba88ba7c9.raw",
+  "rows": 321,
+  "data_kind": "real",
+  "availability_basis": "retrieval",
+  "limitation": "No historical publication dates or vintages verified; strict availability begins at retrieval."
+}

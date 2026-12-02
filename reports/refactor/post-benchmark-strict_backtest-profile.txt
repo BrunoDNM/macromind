@@ -1,0 +1,33 @@
+         643731 function calls (630713 primitive calls) in 0.709 seconds
+
+   Ordered by: cumulative time
+   List reduced from 915 to 25 due to restriction <25>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        1    0.000    0.000    0.709    0.709 benchmark_refactor.py:69(strict_backtest)
+        1    0.013    0.013    0.701    0.701 research.py:80(rolling_origin)
+       84    0.002    0.000    0.400    0.005 research.py:98(history_at)
+      157    0.006    0.000    0.394    0.003 features.py:26(ensure_monthly_series)
+       84    0.002    0.000    0.149    0.002 indicators.py:141(_asof_validated)
+      158    0.001    0.000    0.142    0.001 datetimes.py:821(date_range)
+      158    0.010    0.000    0.141    0.001 datetimes.py:399(_generate_range)
+    22217    0.127    0.000    0.127    0.000 datetimes.py:2729(_generate_range)
+  497/493    0.002    0.000    0.078    0.000 indexing.py:1177(__getitem__)
+      157    0.001    0.000    0.077    0.000 period.py:211(to_timestamp)
+     1232    0.012    0.000    0.077    0.000 series.py:392(__init__)
+      158    0.004    0.000    0.077    0.000 period.py:641(to_timestamp)
+      392    0.002    0.000    0.068    0.000 indexing.py:1398(_getitem_axis)
+      172    0.001    0.000    0.052    0.000 indexing.py:1206(_getbool_axis)
+      159    0.002    0.000    0.049    0.000 datetimelike.py:2296(_with_freq)
+      158    0.001    0.000    0.047    0.000 datetimelike.py:933(inferred_freq)
+       84    0.001    0.000    0.047    0.001 frame.py:6753(drop_duplicates)
+      158    0.001    0.000    0.047    0.000 frequencies.py:89(infer_freq)
+131541/129926    0.029    0.000    0.046    0.000 {built-in method builtins.isinstance}
+      174    0.001    0.000    0.044    0.000 generic.py:4164(_take_with_is_copy)
+      161    0.001    0.000    0.044    0.000 datetimes.py:678(to_datetime)
+      175    0.001    0.000    0.043    0.000 generic.py:4049(take)
+  512/341    0.001    0.000    0.042    0.000 common.py:62(new_method)
+      175    0.001    0.000    0.040    0.000 managers.py:888(take)
+      161    0.001    0.000    0.039    0.000 datetimes.py:211(_maybe_cache)
+
+

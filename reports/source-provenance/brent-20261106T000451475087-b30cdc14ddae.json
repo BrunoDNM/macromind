@@ -1,0 +1,25 @@
+{
+  "key": "brent",
+  "label": "Brent Europe (EIA via Federal Reserve FRED)",
+  "unit": "USD/barrel",
+  "frequency": "daily; monthly mean",
+  "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILBRENTEU",
+  "documentation_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+  "provider": "fred",
+  "retrieved_at": "2026-11-06T00:04:51.475087+00:00",
+  "release_at": null,
+  "request_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILBRENTEU",
+  "request_urls": [
+    "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILBRENTEU"
+  ],
+  "request_start": "2000-01-01",
+  "request_end": "2026-11-05",
+  "raw_sha256": "b30cdc14ddae1f72df40bb942f6926acc9df627cb3c68844d6e18ea65b5cf6f0",
+  "csv_sha256": "97d96b8e3e350bbf4aefcc7220baad5e7a29ff8f9c56f34d645ff3420b690ebc",
+  "csv": "brent-20261106T000451475087-b30cdc14ddae.csv",
+  "raw": "brent-20261106T000451475087-b30cdc14ddae.raw",
+  "rows": 322,
+  "data_kind": "real",
+  "availability_basis": "retrieval",
+  "limitation": "No historical publication dates or vintages verified; strict availability begins at retrieval."
+}

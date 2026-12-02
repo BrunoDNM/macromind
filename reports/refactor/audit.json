@@ -1,0 +1,309 @@
+{
+  "inventory": [
+    ".env.example",
+    ".github/workflows/tests.yml",
+    ".gitignore",
+    "AUDIT.md",
+    "DATA_SOURCES.md",
+    "EXPERIMENTS.md",
+    "METHODOLOGY.md",
+    "MIGRATION_PLAN.md",
+    "MIGRATION_REPORT.md",
+    "README.md",
+    "RESULTS.md",
+    "VALIDATION.md",
+    "alembic.ini",
+    "app.py",
+    "compose.yml",
+    "docs/README_MVP_original.md",
+    "migrations/env.py",
+    "migrations/versions/0001_research.py",
+    "migrations/versions/0002_precision.py",
+    "pytest.ini",
+    "requirements.lock",
+    "requirements.txt",
+    "ruff.toml",
+    "scripts/verify_migration.py",
+    "src/__init__.py",
+    "src/api.py",
+    "src/archive.py",
+    "src/backtesting.py",
+    "src/cli.py",
+    "src/data.py",
+    "src/database.py",
+    "src/experiments.py",
+    "src/features.py",
+    "src/indicators.py",
+    "src/inference.py",
+    "src/models.py",
+    "src/reporting.py",
+    "src/research.py",
+    "src/research_dashboard.py",
+    "src/research_models.py",
+    "src/store.py",
+    "src/verification.py",
+    "tests/conftest.py",
+    "tests/test_backtesting.py",
+    "tests/test_data.py",
+    "tests/test_database.py",
+    "tests/test_features.py",
+    "tests/test_indicators.py",
+    "tests/test_leakage.py",
+    "tests/test_models.py",
+    "tests/test_research.py",
+    "tests/test_research_integration.py"
+  ],
+  "source_sha256": {
+    "DATA_SOURCES.md": "e4e5550108d50aa7420e62bb4fb03ab18d4db703775217b6b1e4190fe030012e",
+    "pytest.ini": "c993dd7bd048d7f9178a8409fedb903c828cc2ce7dcadb5987a79ed2f4bf3c98",
+    "requirements.txt": "ae978f8989346df604a965ce973029bdab9f875f85ff3d0ab15a824220e56a1a",
+    "EXPERIMENTS.md": "0e2bdc0ec880ef0bee3c8d4ded265b58791ca96bde6705537b1697623c4c202e",
+    "alembic.ini": "e7955a0ffb9c32a9c5067d7885ee9197328f17a4a12fb4a5bb556c2b85763aa2",
+    "VALIDATION.md": "cb228e10b43ff0fda5af22957c8a2d6328258539942d28da4741978935e37694",
+    "METHODOLOGY.md": "31a8fa72ede025fa7427a74c2a440e15a8b654df9706e5da9bf0c6fdef69a484",
+    "MIGRATION_PLAN.md": "99da76ad1789a5b2547e92c1ae14e779d2906944363811e273c9751207792d2b",
+    "README.md": "243f9e793b6724a0d492acd42d6694bbc56aed215c97fc86e08adc500335e7a4",
+    "AUDIT.md": "99fa4c157d8183ed76703cbd0fa4df1887ae0ab3b03dca49134b3336d6c65de0",
+    "RESULTS.md": "f48f762e40b0209ce23c8630a35db2fad91197554beaff15182c6fc74d87cee1",
+    ".gitignore": "cc2c484c85b633b40876b0bde7b7ffd3eb436866fb9b4fc9acf0b0ecd4686c02",
+    "ruff.toml": "493abc4a815df9943833b71896d66f6e3824b08ab4d1233e50d8b8e7e8a04f7c",
+    "app.py": "05bb8ce5489043a52b9aee0f07518d21b7d14f44482ae0991208c652a2f40924",
+    "MIGRATION_REPORT.md": "340fc819ea994968044c3dfc2ece54c9f0e5761cdd5134103e6e21b029e5e7c7",
+    "compose.yml": "e21b3b5ff124c75dc4b9263da1519815d2b57a9e5280f8ad088b6cd9913c5ac5",
+    ".github/workflows/tests.yml": "d1fd07b82551c3ff54397148a019f5de4c28966d6bffdf076b9b7ba9b7218736",
+    "docs/README_MVP_original.md": "46196158d69fbe5671a91df907af5cc2c6517fadae7dbfec831d10453dad16ae",
+    "migrations/env.py": "38ebe40baf351443b89f8a7dab60868544cfc29efa72c7e1023d1e6ad33b6913",
+    "migrations/versions/0001_research.py": "bdc251ebcb2ec32292815d158467eec4556ff90781f44653cf44361ebf8986f8",
+    "migrations/versions/0002_precision.py": "003cf722c6fb9b081cfb9081d005c4c354e7f9173b2698782fab292087bd276e",
+    "scripts/verify_migration.py": "4b0b4ba16af21e56214cdab7f6a114493bab1a2c68d56eafa7a6aced26605d44",
+    "src/backtesting.py": "3747480a166dbba1d49e6bdde8ac5a4cc24f9c489c6358cc1ce6df7dbb90c944",
+    "src/store.py": "cda147070eeb51534238213418861e1ded6f165048010037270514a48046111b",
+    "src/research_dashboard.py": "d602fa77af6d8895352084ad44ae260ea3cf26688d41214f9844ef092e13f461",
+    "src/verification.py": "a85223d2d42445c365477169ae736076f61043928fc2026ab21fd190e5d30841",
+    "src/models.py": "f98919b97bd8749508ea72b9d9cc7a208cab759909452805046bed01525cc61d",
+    "src/research.py": "d538d58dac6c48490dbeccdd46b0ae37d7b67d76553b8e55f0406cbe68b6b18c",
+    "src/research_models.py": "5b7d3302436d3e0b2490a72115623991606071b028f305767f858ad5122a152d",
+    "src/database.py": "86d9a6a39e9574c530959d2255bc29e37cf8bf64e594f1bbdbc3f4d8329f4a67",
+    "src/__init__.py": "e3431a2eb2410392bc065833548fd38b5d42a890fb015d669e007cec01076808",
+    "src/features.py": "d2f45b879b8468ad150b498bfcfc49d1a338983c70f8af0adf7a03fa1d5cd80a",
+    "src/indicators.py": "ab5d774c4c57817330a082e02344682cc66d1ac969841fb5ef74836913666652",
+    "src/api.py": "9f620d3280af0cf41b65bb2817984bf9bf41066eb08701c38d0607fbfba87b28",
+    "src/experiments.py": "69a076f3618f3c3acc5bc407feec923081b41a925bebd4d8f5607afe5a00232a",
+    "src/cli.py": "3a3d4a3ba01617fbd102c0ae7283f38826dd8b04f0383081330d9bcebbc451b4",
+    "src/archive.py": "c9710df8eda6c4f938cfdca9b5383730cec05f0d8dbd91ea1d3e2a72a4e6bb99",
+    "src/inference.py": "bab638770d48910e2caca298677d93cd47ebdbf913dfc92a380db4f5f89e05ad",
+    "src/data.py": "f10fb90eb2473d73101204d37ec3c914846ceddd101628cd96ff97d8d6c304c2",
+    "src/reporting.py": "9f89d8de1325197077784990a98c769d7fb3ba501e514036dedfa89178a4dc79",
+    "tests/conftest.py": "46f14bb78f64fe983eae9ca34de1700df9d0a1848951f8c39ece01cb3143aefe",
+    "tests/test_database.py": "86b7b2bbfc4e5de8984944d7eef38e409224abb73d0c4548b19a0533a6afc33e",
+    "tests/test_features.py": "e868a33713edec7b46449af38363d818a9cb055df4e9d43babd7ad997f6e6f60",
+    "tests/test_backtesting.py": "31b8e82a6620728b036b11646a687e9a27ff34e596ce5e26400fe483dfc36f6a",
+    "tests/test_leakage.py": "ef7fb98d210b90cb062c5f9ac28b7e58c9545df54fc94c37f4894b28627ac4ff",
+    "tests/test_research.py": "089800c08b757c33414ac70849f98fab8ff544e8f2d2c6e658e7bc3de50f46c7",
+    "tests/test_research_integration.py": "3085f6e14889b12acd7360773381dcc72840e32545cd8ee6cc3da6aad0c050f6",
+    "tests/test_indicators.py": "e38a13125f31ee0b875d61920c27e3e2f0bca78948fb64bf6b88a5256c3f3a44",
+    "tests/test_models.py": "1c95f5149f7a465a629c8741add787b59ecb0cb16183e64e989e6a6c9caa6bd0",
+    "tests/test_data.py": "6e8579886f9c028eafa23e5da86059dcb0354338f7d8b81a5eaa7db232f3be25"
+  },
+  "python_metrics": [
+    {
+      "file": "app.py",
+      "lines": 700,
+      "functions": 17,
+      "broad_except": 0
+    },
+    {
+      "file": "migrations/env.py",
+      "lines": 23,
+      "functions": 0,
+      "broad_except": 0
+    },
+    {
+      "file": "migrations/versions/0001_research.py",
+      "lines": 96,
+      "functions": 2,
+      "broad_except": 0
+    },
+    {
+      "file": "migrations/versions/0002_precision.py",
+      "lines": 69,
+      "functions": 2,
+      "broad_except": 0
+    },
+    {
+      "file": "scripts/verify_migration.py",
+      "lines": 13,
+      "functions": 0,
+      "broad_except": 0
+    },
+    {
+      "file": "src/backtesting.py",
+      "lines": 226,
+      "functions": 5,
+      "broad_except": 3
+    },
+    {
+      "file": "src/store.py",
+      "lines": 324,
+      "functions": 14,
+      "broad_except": 0
+    },
+    {
+      "file": "src/research_dashboard.py",
+      "lines": 157,
+      "functions": 1,
+      "broad_except": 0
+    },
+    {
+      "file": "src/verification.py",
+      "lines": 48,
+      "functions": 1,
+      "broad_except": 0
+    },
+    {
+      "file": "src/models.py",
+      "lines": 240,
+      "functions": 16,
+      "broad_except": 2
+    },
+    {
+      "file": "src/research.py",
+      "lines": 280,
+      "functions": 7,
+      "broad_except": 1
+    },
+    {
+      "file": "src/research_models.py",
+      "lines": 166,
+      "functions": 3,
+      "broad_except": 0
+    },
+    {
+      "file": "src/database.py",
+      "lines": 214,
+      "functions": 7,
+      "broad_except": 0
+    },
+    {
+      "file": "src/__init__.py",
+      "lines": 3,
+      "functions": 0,
+      "broad_except": 0
+    },
+    {
+      "file": "src/features.py",
+      "lines": 163,
+      "functions": 6,
+      "broad_except": 0
+    },
+    {
+      "file": "src/indicators.py",
+      "lines": 349,
+      "functions": 6,
+      "broad_except": 0
+    },
+    {
+      "file": "src/api.py",
+      "lines": 129,
+      "functions": 11,
+      "broad_except": 0
+    },
+    {
+      "file": "src/experiments.py",
+      "lines": 115,
+      "functions": 2,
+      "broad_except": 0
+    },
+    {
+      "file": "src/cli.py",
+      "lines": 93,
+      "functions": 1,
+      "broad_except": 0
+    },
+    {
+      "file": "src/archive.py",
+      "lines": 46,
+      "functions": 5,
+      "broad_except": 0
+    },
+    {
+      "file": "src/inference.py",
+      "lines": 181,
+      "functions": 5,
+      "broad_except": 0
+    },
+    {
+      "file": "src/data.py",
+      "lines": 461,
+      "functions": 11,
+      "broad_except": 1
+    },
+    {
+      "file": "src/reporting.py",
+      "lines": 176,
+      "functions": 3,
+      "broad_except": 0
+    },
+    {
+      "file": "tests/conftest.py",
+      "lines": 20,
+      "functions": 1,
+      "broad_except": 0
+    },
+    {
+      "file": "tests/test_database.py",
+      "lines": 82,
+      "functions": 7,
+      "broad_except": 0
+    },
+    {
+      "file": "tests/test_features.py",
+      "lines": 99,
+      "functions": 7,
+      "broad_except": 0
+    },
+    {
+      "file": "tests/test_backtesting.py",
+      "lines": 97,
+      "functions": 5,
+      "broad_except": 0
+    },
+    {
+      "file": "tests/test_leakage.py",
+      "lines": 96,
+      "functions": 9,
+      "broad_except": 0
+    },
+    {
+      "file": "tests/test_research.py",
+      "lines": 229,
+      "functions": 18,
+      "broad_except": 0
+    },
+    {
+      "file": "tests/test_research_integration.py",
+      "lines": 158,
+      "functions": 5,
+      "broad_except": 0
+    },
+    {
+      "file": "tests/test_indicators.py",
+      "lines": 89,
+      "functions": 8,
+      "broad_except": 0
+    },
+    {
+      "file": "tests/test_models.py",
+      "lines": 47,
+      "functions": 5,
+      "broad_except": 0
+    },
+    {
+      "file": "tests/test_data.py",
+      "lines": 211,
+      "functions": 21,
+      "broad_except": 0
+    }
+  ],
+  "duplicate_function_bodies": []
+}

@@ -1,0 +1,25 @@
+{
+  "key": "fx",
+  "label": "USD venda, média mensal",
+  "unit": "BRL/USD",
+  "frequency": "monthly",
+  "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.3698/dados",
+  "documentation_url": "https://www3.bcb.gov.br/sgspub/consultarvalores/consultarValoresSeries.do?method=consultarSeries&series=3698",
+  "provider": "sgs",
+  "retrieved_at": "2026-11-06T00:02:28.518755+00:00",
+  "release_at": null,
+  "request_url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.3698/dados?formato=json&dataInicial=01%2F01%2F2000&dataFinal=05%2F11%2F2026",
+  "request_urls": [
+    "https://api.bcb.gov.br/dados/serie/bcdata.sgs.3698/dados?formato=json&dataInicial=01%2F01%2F2000&dataFinal=05%2F11%2F2026"
+  ],
+  "request_start": "2000-01-01",
+  "request_end": "2026-11-05",
+  "raw_sha256": "b14344731d9a0c5738c7e3edf64fc94c7d4882d6afc5652c196287bfa7f64094",
+  "csv_sha256": "152001e2974f07309aed215a95a00a302609206014f09c29f46a4200b716c900",
+  "csv": "fx-20261106T000228518755-b14344731d9a.csv",
+  "raw": "fx-20261106T000228518755-b14344731d9a.raw",
+  "rows": 322,
+  "data_kind": "real",
+  "availability_basis": "retrieval",
+  "limitation": "No historical publication dates or vintages verified; strict availability begins at retrieval."
+}

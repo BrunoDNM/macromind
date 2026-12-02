@@ -1,0 +1,88 @@
+{
+  "project": "MacroMind",
+  "pairs": 5,
+  "scope": "Alternating archived/current processes, 2 timed repetitions per process; exact original outputs checked",
+  "order": [
+    {
+      "pair": 0,
+      "phase": "before"
+    },
+    {
+      "pair": 0,
+      "phase": "after"
+    },
+    {
+      "pair": 1,
+      "phase": "after"
+    },
+    {
+      "pair": 1,
+      "phase": "before"
+    },
+    {
+      "pair": 2,
+      "phase": "before"
+    },
+    {
+      "pair": 2,
+      "phase": "after"
+    },
+    {
+      "pair": 3,
+      "phase": "after"
+    },
+    {
+      "pair": 3,
+      "phase": "before"
+    },
+    {
+      "pair": 4,
+      "phase": "before"
+    },
+    {
+      "pair": 4,
+      "phase": "after"
+    }
+  ],
+  "cases": {
+    "strict_backtest": {
+      "seconds": {
+        "before": [
+          0.393465708,
+          0.395349084,
+          0.390960666,
+          0.391894083,
+          0.397706958,
+          0.398678375,
+          0.392237959,
+          0.393289708,
+          0.39392625,
+          0.392610667
+        ],
+        "after": [
+          0.1908415,
+          0.192955833,
+          0.190557708,
+          0.190927208,
+          0.191368125,
+          0.191250333,
+          0.189295125,
+          0.190398042,
+          0.193061,
+          0.191267125
+        ]
+      },
+      "diagnostics": {
+        "before": {},
+        "after": {}
+      },
+      "result_sha256": "b2fb4105ad098dcd666eef7843de4f8248ab58ae1494d73ffe56a35fc961e57c",
+      "units": 72,
+      "median_seconds": {
+        "before": 0.39337770800000005,
+        "after": 0.1910887705
+      },
+      "before_over_after": 2.058612376701644
+    }
+  }
+}

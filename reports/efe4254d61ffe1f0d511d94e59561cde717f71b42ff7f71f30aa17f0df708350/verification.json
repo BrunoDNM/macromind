@@ -1,0 +1,10 @@
+{
+  "experiment_id": "efe4254d61ffe1f0d511d94e59561cde717f71b42ff7f71f30aa17f0df708350",
+  "forecast_rows": 4320,
+  "metric_rows": 45,
+  "maximum_metric_difference": 0.0,
+  "hashes_verified": true,
+  "rerun_tail_origins": 2,
+  "rerun_forecast_rows": 90,
+  "maximum_rerun_difference": 0.0
+}

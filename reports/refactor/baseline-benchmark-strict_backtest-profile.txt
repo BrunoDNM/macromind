@@ -1,0 +1,33 @@
+         1743667 function calls (1703097 primitive calls) in 0.869 seconds
+
+   Ordered by: cumulative time
+   List reduced from 922 to 25 due to restriction <25>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        1    0.000    0.000    0.869    0.869 benchmark_refactor.py:50(strict_backtest)
+        1    0.007    0.007    0.864    0.864 research.py:80(rolling_origin)
+       84    0.002    0.000    0.698    0.008 research.py:98(history_at)
+       84    0.002    0.000    0.559    0.007 indicators.py:137(asof_series)
+       85    0.005    0.000    0.469    0.006 indicators.py:87(validate_vintages)
+      157    0.003    0.000    0.217    0.001 features.py:26(ensure_monthly_series)
+      497    0.002    0.000    0.118    0.000 datetimes.py:678(to_datetime)
+     3164    0.017    0.000    0.108    0.000 series.py:392(__init__)
+ 1253/913    0.002    0.000    0.103    0.000 indexing.py:1177(__getitem__)
+     1064    0.002    0.000    0.085    0.000 indexing.py:1398(_getitem_axis)
+      497    0.002    0.000    0.083    0.000 datetimes.py:211(_maybe_cache)
+     2476    0.005    0.000    0.079    0.000 frame.py:4073(__getitem__)
+      158    0.000    0.000    0.076    0.000 datetimes.py:821(date_range)
+      158    0.005    0.000    0.075    0.000 datetimes.py:399(_generate_range)
+      242    0.004    0.000    0.072    0.000 period.py:641(to_timestamp)
+350178/342347    0.042    0.000    0.070    0.000 {built-in method builtins.isinstance}
+    22217    0.068    0.000    0.068    0.000 datetimes.py:2729(_generate_range)
+      169    0.001    0.000    0.066    0.000 frame.py:7019(sort_values)
+      508    0.001    0.000    0.063    0.000 indexing.py:1206(_getbool_axis)
+      594    0.001    0.000    0.059    0.000 generic.py:4164(_take_with_is_copy)
+      595    0.002    0.000    0.057    0.000 generic.py:4049(take)
+ 1184/761    0.001    0.000    0.056    0.000 common.py:62(new_method)
+      390    0.002    0.000    0.054    0.000 indexing.py:1033(_getitem_lowerdim)
+      340    0.001    0.000    0.054    0.000 indexing.py:1366(_getitem_tuple)
+      255    0.000    0.000    0.054    0.000 accessor.py:111(f)
+
+
