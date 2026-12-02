@@ -156,3 +156,48 @@ def test_research_dashboard_loads_without_network(monkeypatch):
     )
     assert not app.exception
     assert app.title[0].value == "MacroMind"
+
+
+def test_repeat_tolerates_one_float_step_but_rejects_larger_changes(research_store):
+    import math
+
+    from sqlalchemy import select, update
+
+    from src.store import forecasts
+
+    store = research_store
+    key = seed_snapshot(store)
+    cfg = ResearchConfig(
+        test_origins=1,
+        windows=(60,),
+        models=("naive",),
+        information_mode="experimental_latest_vintage",
+        data_kind="simulated",
+    )
+    info, predictions, tables = execute_experiment(store, key, cfg)
+    with store.engine.begin() as conn:
+        row = (
+            conn.execute(
+                select(forecasts).where(
+                    forecasts.c.experiment_id == info["experiment_id"]
+                )
+            )
+            .mappings()
+            .first()
+        )
+        where = (
+            (forecasts.c.experiment_id == row["experiment_id"])
+            & (forecasts.c.window == row["window"])
+            & (forecasts.c.origin == row["origin"])
+            & (forecasts.c.horizon == row["horizon"])
+            & (forecasts.c.model == row["model"])
+        )
+        details = dict(row["details"])
+        details["actual"] = math.nextafter(details["actual"], math.inf)
+        conn.execute(update(forecasts).where(where).values(details=details))
+    store.save_experiment(info, predictions, tables)
+    with store.engine.begin() as conn:
+        details["actual"] += 1e-6
+        conn.execute(update(forecasts).where(where).values(details=details))
+    with pytest.raises(ValueError, match="Reproducibility failure"):
+        store.save_experiment(info, predictions, tables)

@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import math
 import os
 from datetime import UTC, date, datetime
 
@@ -224,7 +225,32 @@ class ResearchStore:
                 def order(row):
                     return (row["window"], row["origin"], row["horizon"], row["model"])
 
-                if sorted(old, key=order) != sorted(details, key=order):
+                def same_record(saved, current):
+                    if saved.keys() != current.keys():
+                        return False
+                    for field, value in saved.items():
+                        other = current[field]
+                        if value == other:
+                            continue
+                        # MySQL JSON can return the adjacent IEEE-754 value.
+                        if (
+                            isinstance(value, float)
+                            and isinstance(other, float)
+                            and math.isfinite(value)
+                            and math.isfinite(other)
+                            and abs(value - other)
+                            <= max(math.ulp(value), math.ulp(other))
+                        ):
+                            continue
+                        return False
+                    return True
+
+                if len(old) != len(details) or any(
+                    not same_record(saved, current)
+                    for saved, current in zip(
+                        sorted(old, key=order), sorted(details, key=order)
+                    )
+                ):
                     raise ValueError(
                         "Reproducibility failure: same identity produced different forecasts"
                     )
